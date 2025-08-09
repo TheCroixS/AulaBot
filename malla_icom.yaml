@@ -1,0 +1,41 @@
+carrera:
+  nombre: "Ingeniería Comercial"
+  codigo: "ICOM"
+  niveles: 5
+  cohortes:
+    - "Año 1"
+    - "Año 2"
+    - "Año 3"
+    - "Año 4"
+    - "Año 5"
+plan:
+  Año 1:
+    - { sigla: ECO101, nombre: "Introducción a la Economía" }
+    - { sigla: MAT101, nombre: "Cálculo I" }
+    - { sigla: ADM101, nombre: "Fundamentos de Administración" }
+    - { sigla: CON101, nombre: "Contabilidad I" }
+    - { sigla: TIC101, nombre: "Herramientas Digitales" }
+  Año 2:
+    - { sigla: ECO201, nombre: "Microeconomía I" }
+    - { sigla: ECO202, nombre: "Macroeconomía I" }
+    - { sigla: MAT201, nombre: "Estadística I" }
+    - { sigla: CON201, nombre: "Contabilidad II" }
+    - { sigla: DER201, nombre: "Derecho Económico" }
+  Año 3:
+    - { sigla: FIN301, nombre: "Finanzas I" }
+    - { sigla: MK301, nombre: "Marketing" }
+    - { sigla: OPR301, nombre: "Gestión de Operaciones" }
+    - { sigla: ECO301, nombre: "Microeconomía II" }
+    - { sigla: RH301, nombre: "Gestión de Personas" }
+  Año 4:
+    - { sigla: FIN401, nombre: "Finanzas II" }
+    - { sigla: MK401, nombre: "Investigación de Mercado" }
+    - { sigla: ECO401, nombre: "Macroeconomía II" }
+    - { sigla: STR401, nombre: "Estrategia Empresarial" }
+    - { sigla: ETI401, nombre: "Ética y Sostenibilidad" }
+  Año 5:
+    - { sigla: CG501, nombre: "Control de Gestión" }
+    - { sigla: EMP501, nombre: "Emprendimiento e Innovación" }
+    - { sigla: ELE501, nombre: "Electivo 1" }
+    - { sigla: ELE502, nombre: "Electivo 2" }
+    - { sigla: TT501, nombre: "Trabajo de Título" }

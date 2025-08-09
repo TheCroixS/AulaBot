@@ -1,0 +1,25 @@
+interval_minutes: 45
+max_items_per_source: 15
+duplicate_window_days: 21
+sources:
+  - name: arxiv-ia
+    type: arxiv
+    query: "cat:cs.LG OR cat:cs.AI"
+  - name: crossref-gestion
+    type: crossref
+    query: "balanced scorecard OR project evaluation"
+  - name: pubmed-salud
+    type: pubmed
+    query: "primary health care OR public health"
+  - name: semantic-ods
+    type: semantic
+    query: "sustainable development goals"
+  - name: oecd-rss
+    type: rss
+    url: "https://www.oecd.org/rss.xml"
+  - name: un-news-rss
+    type: rss
+    url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+  - name: github-releases-ml
+    type: github
+    repos: ["pytorch/pytorch", "tensorflow/tensorflow", "scikit-learn/scikit-learn"]

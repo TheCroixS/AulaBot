@@ -1,0 +1,45 @@
+categories:
+  IA:
+    channel: "noticias-ia"
+    ping_roles: ["IA"]
+    keywords:
+      include: ["inteligencia artificial", "machine learning", "deep learning", "transformer", "LLM", "visión por computador", "reinforcement learning", "diffusion"]
+      exclude: ["videojuego", "trailer"]
+  Telecom:
+    channel: "noticias-telecom"
+    ping_roles: ["Telecom"]
+    keywords:
+      include: ["5G", "6G", "mmWave", "spectrum", "fibra óptica", "backhaul", "latencia", "NR-DC", "Open RAN"]
+  Gestion:
+    channel: "noticias-gestion"
+    ping_roles: ["Gestion"]
+    keywords:
+      include: ["balanced scorecard", "evaluación de proyectos", "lean", "gestión de procesos", "KPIs", "costos", "WACC", "TIR", "VAN"]
+  Salud:
+    channel: "noticias-salud"
+    ping_roles: ["Salud"]
+    keywords:
+      include: ["ensayo clínico", "epidemiología", "atención primaria", "salud pública", "biomarcadores"]
+  Pymes:
+    channel: "noticias-pymes"
+    ping_roles: ["Pymes"]
+    keywords:
+      include: ["emprendimiento", "PYME", "microempresa", "formalización", "subsidio", "Sercotec", "Corfo"]
+  ODS:
+    channel: "noticias-ods"
+    ping_roles: ["ODS"]
+    keywords:
+      include: ["Objetivos de Desarrollo Sostenible", "ONU", "CEPAL", "pobreza", "sostenibilidad", "cambio climático", "NOx", "economía circular"]
+  Innovacion:
+    channel: "noticias-innovacion"
+    ping_roles: ["Innovacion"]
+    keywords:
+      include: ["papers with code", "benchmark", "state-of-the-art", "prototipo", "aceleradora", "fondecyt", "convocatoria"]
+routing:
+  threshold_single: 0.6
+  threshold_multilabel: 0.75
+  max_categories_per_item: 3
+  fallback:
+    category: "General"
+    channel: "noticias-general"
+    ping_roles: []
