@@ -1,0 +1,12 @@
+interval_minutes: 60
+max_items_per_source: 10
+sources:
+  - name: arxiv-ia
+    type: arxiv
+    query: "cat:cs.LG OR cat:cs.AI"
+  - name: oecd-rss
+    type: rss
+    url: "https://www.oecd.org/rss.xml"
+  - name: news-general
+    type: rss
+    url: "https://rss.cnn.com/rss/edition.rss"

@@ -1,0 +1,63 @@
+categories:
+  IA:
+    channel: "noticias-ia"
+    ping_roles: ["IA"]
+    keywords:
+      - "inteligencia artificial"
+      - "machine learning"
+      - "deep learning"
+      - "modelo"
+      - "neuronales"
+  Telecom:
+    channel: "noticias-telecom"
+    ping_roles: ["Telecom"]
+    keywords:
+      - "5G"
+      - "6G"
+      - "fibra"
+      - "red"
+      - "frecuencia"
+  Gestion:
+    channel: "noticias-gestion"
+    ping_roles: ["Gestion"]
+    keywords:
+      - "gestión"
+      - "administración"
+      - "procesos"
+      - "estrategia"
+  Salud:
+    channel: "noticias-salud"
+    ping_roles: ["Salud"]
+    keywords:
+      - "salud"
+      - "hospital"
+      - "médico"
+      - "enfermedad"
+  Pymes:
+    channel: "noticias-pymes"
+    ping_roles: ["Pymes"]
+    keywords:
+      - "pyme"
+      - "emprendimiento"
+      - "microempresa"
+  ODS:
+    channel: "noticias-ods"
+    ping_roles: ["ODS"]
+    keywords:
+      - "ODS"
+      - "sostenible"
+      - "sostenibilidad"
+      - "ONU"
+      - "desarrollo"
+  Innovacion:
+    channel: "noticias-innovacion"
+    ping_roles: ["Innovacion"]
+    keywords:
+      - "innovación"
+      - "nueva tecnología"
+      - "startup"
+routing:
+  fallback:
+    category: "General"
+    channel: "noticias-general"
+    ping_roles: []

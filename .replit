@@ -1,0 +1,3 @@
+run = "npm start"
+install = "npm install"
+language = "nodejs"
